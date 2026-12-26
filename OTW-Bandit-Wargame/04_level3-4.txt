@@ -1,0 +1,11 @@
+bandit3@bandit:~/inhere$ ls -A
+...Hiding-From-You
+bandit3@bandit:~/inhere$ ls -a
+.  ..  ...Hiding-From-You
+bandit3@bandit:~/inhere$ cd ...Hiding-From-You
+-bash: cd: ...Hiding-From-You: Not a directory
+bandit3@bandit:~/inhere$ cat ...Hiding-From-You
+xzTXq1rDJQVVAzdv5cHq1TQytTWufAMq
+
+found the password in this file
+used the ls -a or ls -A command to see all files in this directory including hidden, .. . files
