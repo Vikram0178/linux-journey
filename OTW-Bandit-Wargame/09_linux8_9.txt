@@ -1,0 +1,10 @@
+bandit8@bandit:~$ sort data.txt | uniq -u
+EjmOSvuAu7sGAHqHVcBDPirRe9T03kxl
+
+"we use sort to arrange the lines of data.txt alphabetically in order and then use | which is known as pipe used to combine 2 commands 
+the output which we recieve on left side of | pipe is transferred to right as input 
+so sort data.txt acts as input to uniq -u 
+uniq removes the lines which are unique relative to adjacent(line below) lines
+but we have problem uniq only considers adjacent(nearby) lines to check for repetition so it might repeat the words
+so thats why we use sort to bring identical lines together now it removes all duplicates
+and uniq -u gives us the line which repeats only once"
