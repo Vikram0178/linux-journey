@@ -1,0 +1,64 @@
+"used the command find to find a specific file having properties like its not executable,but human readable and is type of file and is of size 1033 bytes
+used the command find . -type f -size 1033 ! -executable
+find is the command
+. was used to specify the search in current directory and -type is used to specify the type whether its a file or directory and -size was used to specify its size along with 1033c where 1033 stands for magnitude and c stands for its unit that is bytes
+and ! is used to say NOT -executable
+it meant a file which is not executable"
+pXa26xhMWaC2SvDotA4r9EgZkulOeSBW  --- this was the password that we found
+
+
+
+bandit5@bandit:~$ ls
+inhere
+bandit5@bandit:~$ cd inhere
+bandit5@bandit:~/inhere$ ls
+maybehere00  maybehere03  maybehere06  maybehere09  maybehere12  maybehere15  maybehere18
+maybehere01  maybehere04  maybehere07  maybehere10  maybehere13  maybehere16  maybehere19
+maybehere02  maybehere05  maybehere08  maybehere11  maybehere14  maybehere17
+bandit5@bandit:~/inhere$ file ./*
+./maybehere00: directory
+./maybehere01: directory
+./maybehere02: directory
+./maybehere03: directory
+./maybehere04: directory
+./maybehere05: directory
+./maybehere06: directory
+./maybehere07: directory
+./maybehere08: directory
+./maybehere09: directory
+./maybehere10: directory
+./maybehere11: directory
+./maybehere12: directory
+./maybehere13: directory
+./maybehere14: directory
+./maybehere15: directory
+./maybehere16: directory
+./maybehere17: directory
+./maybehere18: directory
+./maybehere19: directory
+bandit5@bandit:~/inhere$ ls -a
+.            maybehere01  maybehere04  maybehere07  maybehere10  maybehere13  maybehere16  maybehere19
+..           maybehere02  maybehere05  maybehere08  maybehere11  maybehere14  maybehere17
+maybehere00  maybehere03  maybehere06  maybehere09  maybehere12  maybehere15  maybehere18
+bandit5@bandit:~/inhere$ cd maybehere00
+bandit5@bandit:~/inhere/maybehere00$ ls
+-file1  -file2  -file3  spaces file1  spaces file2  spaces file3
+bandit5@bandit:~/inhere/maybehere00$ file ./*
+./-file1:       ASCII text, with very long lines (1038)
+./-file2:       ASCII text, with very long lines (9387)
+./-file3:       OpenPGP Secret Key
+./spaces file1: ASCII text, with very long lines (6117)
+./spaces file2: ASCII text, with very long lines (6849)
+./spaces file3: data
+bandit5@bandit:~/inhere/maybehere00$ cd --
+bandit5@bandit:~$ cd inhere
+bandit5@bandit:~/inhere$ ls
+maybehere00  maybehere03  maybehere06  maybehere09  maybehere12  maybehere15  maybehere18
+maybehere01  maybehere04  maybehere07  maybehere10  maybehere13  maybehere16  maybehere19
+maybehere02  maybehere05  maybehere08  maybehere11  maybehere14  maybehere17
+bandit5@bandit:~/inhere$ find . type -f size -1033c ! -executable
+find: unknown predicate `-f'
+bandit5@bandit:~/inhere$ find . -type f -size 1033c ! -executable
+./maybehere07/.file2
+bandit5@bandit:~/inhere$ cat ./maybehere07/.file2
+pXa26xhMWaC2SvDotA4r9EgZkulOeSBW
