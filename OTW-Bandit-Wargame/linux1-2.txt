@@ -1,0 +1,6 @@
+cat ./-
+PK8fYLZg2hnHSz83plBL1iEPKdD3QToB  --- password for next level
+
+used the command cat to view the file
+learning - use ./ before any file named - so that linux stops treating it as an option to a command
+and treat it like a file/directory and perform command operation on it
