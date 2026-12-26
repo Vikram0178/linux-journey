@@ -1,0 +1,22 @@
+bandit4@bandit:~/inhere$ file ./*
+./-file00: data
+./-file01: data
+./-file02: data
+./-file03: data
+./-file04: data
+./-file05: data
+./-file06: data
+./-file07: ASCII text
+./-file08: data
+./-file09: data
+bandit4@bandit:~/inhere$ cat ./-file07
+6C7h9GD8M6ai5nr7wo1RonrzFjj9yIrG
+bandit4@bandit:~/inhere$
+
+
+we used file command to identify what files are human readable 
+like ascii text is usually human readable file
+but the other file types which says data it means its either in binary or other unrecognized format which humans cant read
+file is used to determine contents in a file instead of just its extension at end we see visibly
+it uses magic numbers/magic bytes to identify the file type 
+like jpg image has some magic bytes common in starting which can be used to identify if its jpg or other file type such as text
