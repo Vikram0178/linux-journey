@@ -1,0 +1,4 @@
+Solved using the command 
+ssh -p 2220 bandit0@bandit.labs.overthewire.org
+later prompted yes to fingerprinting authentication
+entered password bandit0 and boom
