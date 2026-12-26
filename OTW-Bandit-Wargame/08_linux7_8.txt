@@ -1,0 +1,9 @@
+bandit7@bandit:~$ ls
+data.txt
+bandit7@bandit:~$ grep "millionth" data.txt
+millionth       VR1ljMayciFxbnUokuQmJFw6QC9VKtub
+
+"found the password using grep command
+grep is used to matching text in a file so it gives that line in which text which we specify matches
+assume we typed grep "millionth" data.txt
+it searches for millionth word in data.txt"
