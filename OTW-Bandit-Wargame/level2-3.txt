@@ -1,0 +1,7 @@
+bandit2@bandit:~$ cat './--spaces in this filename--'
+7ZZ2LFrykP2zEyvBl4m3clcL7tGYJPME
+
+linux treats spaces in filename as multiple files and hence when we enter cat x y z for example
+it treats x y z as separate multiple files instead of single file
+so the solution is single quote or double quotes
+and for short dashes add ./ so it doesn't consider it as an option to a command and consider it a file
