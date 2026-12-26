@@ -1,4 +1,4 @@
 found the password for next level using the command cat
 The password you are looking for is: 6y2kwnwK6grgvwvpvLaa2T1cpFEKOhNR
 got this output when used cat readme
-now i have to use it to login to next level
+now i have to use it to login to next level using ssh -p 2220 bandit1@host/ip
